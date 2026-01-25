@@ -1,0 +1,18 @@
+# Distribution Line
+#
+#          NTYPE
+               1
+#             NO           NCOND             SEP            RAD1            RAD2             MUC            RHOC
+# OC 60
+               1               1       0.0000000  5.0000000E-003  2.4292811E-003       1.0000000  1.8780000E-008
+#            NPW
+               3
+#             NO           ITYPE               X          YTOWER            YMID           ITRPS
+               1               1      -0.4500000      11.5000000      11.5000000               0
+               2               1       0.0000000      11.5000000      11.5000000               0
+               3               1       1.0000000      11.5000000      11.5000000               0
+#            NGW
+               0
+#             NO           ITYPE               X          YTOWER            YMID
+#           RHOE
+      50.0000000
